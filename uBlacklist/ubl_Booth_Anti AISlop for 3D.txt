@@ -112,7 +112,11 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://yohakudouguten.booth.pm/*
 *://3dmodelsell.booth.pm/*
 *://edith-jp.booth.pm/*
-
+*://hoshitsuzuri-3d.booth.pm/
+*://aishop-yyitp.booth.pm/*
+*://yofukesha.booth.pm/*
+*://hoshifuyu.booth.pm/*
+*://gkmedia.booth.pm/*
 # ----
 # - Request Add
 #
