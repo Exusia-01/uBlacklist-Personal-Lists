@@ -122,6 +122,10 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://nova999-works.booth.pm/*
 *://nexoranworks.booth.pm/*
 *://sudamathaizu.booth.pm/*
+*://hirohgxx.booth.pm/*
+*://strobila.booth.pm/*
+*://noachan.booth.pm/*
+*://ys-room.booth.pm/*
 # ----
 # - Request Add
 #
