@@ -67,6 +67,51 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://3dmove.booth.pm/*
 *://aiechacker.booth.pm/*
 *://kiiboado.booth.pm/*
+# 20261230 add
+*://pactworks.booth.pm/*
+*://destiny97.booth.pm/*
+*://tanuponai.booth.pm/*
+*://pacho-tools.booth.pm/*
+*://talmograph.booth.pm/*
+*://graelyth.booth.pm/*
+*://tornhamstring.booth.pm/*
+*://dock1ng-niboshi.booth.pm/*
+*://gramshift.booth.pm/*
+*://galvampire.booth.pm/*
+*://mingshi.booth.pm/*
+*://aive.booth.pm/*
+*://motouchi.booth.pm/*
+*://ona-studio.booth.pm/*
+*://usagi-network.booth.pm/*
+*://ai-neco.booth.pm/*
+*://nightveil-avatar.booth.pm/*
+*://vaelntn.booth.pm/*
+*://kirakira-parts.booth.pm/*
+*://hitotema-bungu.booth.pm/*
+*://fatfishdiary.booth.pm/*
+*://rekp0501.booth.pm/*
+*://hitohira-zokei.booth.pm/*
+*://dagrario.booth.pm/*
+*://kobashop.booth.pm/*
+*://heartwarmworks.booth.pm/*
+*://imbolc.booth.pm/*
+*://pod-koubou.booth.pm/*
+*://rubberlatex.booth.pm/*
+*://djfreq.booth.pm/*
+*://lesserstudio.booth.pm/*
+*://sogom.booth.pm/*
+*://hyakkaworks.booth.pm/*
+*://haru-r.booth.pm/*
+*://khanshop.booth.pm/*
+*://sodustry-8888.booth.pm/*
+*://oddition.booth.pm/*
+*://mintedshop.booth.pm/*
+*://shii-lab.booth.pm/*
+*://almighty3d.booth.pm/*
+*://kers.booth.pm/*
+*://yohakudouguten.booth.pm/*
+*://3dmodelsell.booth.pm/*
+*://edith-jp.booth.pm/*
 
 # ----
 # - Request Add
