@@ -148,6 +148,19 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://lumi-works-365.booth.pm/*
 *://truckpridejapan.booth.pm/*
 *://solen.booth.pm/*
+*://juwek.booth.pm/*
+*://yutahhh.booth.pm/*
+*://hamagames.booth.pm/*
+*://wildfablestudio.booth.pm/*
+*://hoshimakura.booth.pm/*
+*://kasou-youhin.booth.pm/*
+*://kazoe.booth.pm/*
+*://satoshouten.booth.pm/*
+*://rikujin.booth.pm/*
+*://projectcorelinjp.booth.pm/*
+*://gonspartanz.booth.pm/*
+*://creatorflow.booth.pm/*
+*://aine-create.booth.pm/*
 
 # ----
 # - Request Add
