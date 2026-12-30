@@ -67,7 +67,6 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://3dmove.booth.pm/*
 *://aiechacker.booth.pm/*
 *://kiiboado.booth.pm/*
-# 20261230 add
 *://pactworks.booth.pm/*
 *://destiny97.booth.pm/*
 *://tanuponai.booth.pm/*
@@ -127,6 +126,28 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://noachan.booth.pm/*
 *://ys-room.booth.pm/*
 *://zenbu10oku.booth.pm/*
+*://tynfg.booth.pm/*
+*://tqshdosid.booth.pm/*
+*://off-centerworks.booth.pm/*
+*://fine-lab.booth.pm/*
+*://imaimaima.booth.pm/*
+*://ivv.booth.pm/*
+*://xiaodong.booth.pm/*
+*://joukyuu.booth.pm/*
+*://sairollstudio.booth.pm/*
+*://mizupico.booth.pm/*
+*://kasane-lab.booth.pm/*
+*://zenqira.booth.pm/*
+*://kenji173.booth.pm/*
+*://codedevil.booth.pm/*
+*://dyl0115.booth.pm/*
+*://yoinui.booth.pm/*
+*://hoshinui-atelier.booth.pm/*
+*://kens-works.booth.pm/*
+*://hmc-catalog.booth.pm/*
+*://lumi-works-365.booth.pm/*
+*://truckpridejapan.booth.pm/*
+*://solen.booth.pm/*
 
 # ----
 # - Request Add
