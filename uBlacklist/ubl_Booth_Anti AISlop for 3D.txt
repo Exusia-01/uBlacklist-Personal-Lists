@@ -1,0 +1,76 @@
+# name: Booth_Anti AISlop for 3D
+# homepage: 
+# license: MIT-0
+# description: くたばれAISlop。3Dカテゴリ用、完全に個人用なので誰かこれコピーしてデカい共有リスト作って。
+# 
+# ----
+# List.Start
+# - Repository Add
+# 
+*://monmusu3d.booth.pm/*
+*://rilyane.booth.pm/*
+*://yoiyamin.booth.pm/*
+*://shinoru-lab.booth.pm/*
+*://tsurutsuru.booth.pm/*
+*://ai-games-4987.booth.pm/*
+*://gengetsu32.booth.pm/*
+*://studio-marny.booth.pm/*
+*://princesskaguya.booth.pm/*
+*://nexora3d.booth.pm/*
+*://noylatelier.booth.pm/*
+*://onecoin50.booth.pm/*
+*://jima3d.booth.pm/*
+*://ator.booth.pm/*
+*://tide-workshop.booth.pm/*
+*://maximum-tools.booth.pm/*
+*://moonlitprops.booth.pm/*
+*://himanchu.booth.pm/*
+*://abundant-works.booth.pm/*
+*://tornio-works.booth.pm/*
+*://toki99.booth.pm/*
+*://bosutakorika.booth.pm/*
+*://kayoko-music.booth.pm/*
+*://tomatoforge3d.booth.pm/*
+*://tsukumo-lab.booth.pm/*
+*://lyrasamaishere.booth.pm/*
+*://plstudio.booth.pm/*
+*://streamstars.booth.pm/*
+*://solongrey9.booth.pm/*
+*://lyra-fantasy.booth.pm/*
+*://seoul-yogi-jogi.booth.pm/*
+*://xgodei.booth.pm/*
+*://siosionacl.booth.pm/*
+*://jojoo.booth.pm/*
+*://yoina-atelier.booth.pm/*
+*://silentpalette.booth.pm/*
+*://felixezro.booth.pm/*
+*://luminoa.booth.pm/*
+*://roxy-shop.booth.pm/*
+*://talcoewer.booth.pm/*
+*://istariassets.booth.pm/*
+*://oyakoya.booth.pm/*
+*://tokoyo-kobo.booth.pm/*
+*://volk.booth.pm/*
+*://umicandy.booth.pm/*
+*://player-software.booth.pm/*
+*://shibafu-kobo.booth.pm/*
+*://sleepysummer.booth.pm/*
+*://nekotabi-kobo.booth.pm/*
+*://yui-v-v-love.booth.pm/*
+*://snowbellstore.booth.pm/*
+*://yoshipu.booth.pm/*
+*://momox358.booth.pm/*
+*://meterya.booth.pm/*
+*://d-studio.booth.pm/*
+*://cozyblockzone.booth.pm/*
+*://ugokiya.booth.pm/*
+*://3dmove.booth.pm/*
+*://aiechacker.booth.pm/*
+*://kiiboado.booth.pm/*
+
+# ----
+# - Request Add
+#
+
+# ----
+# List.End
