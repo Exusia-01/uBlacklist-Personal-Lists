@@ -117,6 +117,11 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://yofukesha.booth.pm/*
 *://hoshifuyu.booth.pm/*
 *://gkmedia.booth.pm/*
+*://sanguine-nite.booth.pm/*
+*://rurikou.booth.pm/*
+*://nova999-works.booth.pm/*
+*://nexoranworks.booth.pm/*
+*://sudamathaizu.booth.pm/*
 # ----
 # - Request Add
 #
