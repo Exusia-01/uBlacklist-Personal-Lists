@@ -126,6 +126,8 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://strobila.booth.pm/*
 *://noachan.booth.pm/*
 *://ys-room.booth.pm/*
+*://zenbu10oku.booth.pm/*
+
 # ----
 # - Request Add
 #
