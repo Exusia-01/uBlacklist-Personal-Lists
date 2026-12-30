@@ -1,11 +1,11 @@
-# name: Booth_Anti AISlop for 3D
-# homepage: 
-# license: MIT-0
-# description: くたばれAISlop。3Dカテゴリ用、完全に個人用なので誰かこれコピーしてデカい共有リスト作って。
-# 
-# ----
+---
+name: Booth_Anti AISlop for 3D
+homepage: https://github.com/Exusia-01/uBlacklist-Personal-Lists/raw/refs/heads/main/uBlacklist/ubl_Booth_Anti%20AISlop%20for%203D.txt
+license: MIT-0
+description: くたばれAISlop。3Dカテゴリ用、完全に個人用なので誰かこれコピーしてデカい共有リスト作って。
+---
 # List.Start
-# - Repository Add
+# - Repository Owner Add
 # 
 *://monmusu3d.booth.pm/*
 *://rilyane.booth.pm/*
