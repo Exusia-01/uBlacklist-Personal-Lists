@@ -161,6 +161,8 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://gonspartanz.booth.pm/*
 *://creatorflow.booth.pm/*
 *://aine-create.booth.pm/*
+*://gps.booth.pm/*
+*://nyapico.booth.pm/*
 
 # ----
 # - Request Add
