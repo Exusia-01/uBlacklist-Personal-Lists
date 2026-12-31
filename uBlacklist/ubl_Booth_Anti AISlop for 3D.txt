@@ -163,6 +163,13 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://aine-create.booth.pm/*
 *://gps.booth.pm/*
 *://nyapico.booth.pm/*
+*://asa3d.booth.pm/*
+*://gsnstr.booth.pm/*
+*://rupuka.booth.pm/*
+*://omochka.booth.pm/*
+*://hidemio.booth.pm/*
+*://voulezvous.booth.pm/*
+*://yoimachi-tools.booth.pm/*
 
 # ----
 # - Request Add
