@@ -170,6 +170,17 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://hidemio.booth.pm/*
 *://voulezvous.booth.pm/*
 *://yoimachi-tools.booth.pm/*
+*://0808rugusu.booth.pm/*
+*://oto-hikidashi.booth.pm/*
+*://myojodo.booth.pm/*
+*://seideshi03.booth.pm/*
+*://yutaharuna.booth.pm/*
+*://yanknt.booth.pm/*
+*://yomigaeru3d.booth.pm/*
+*://nyanchu-3d-labo.booth.pm/*
+*://enh-studio.booth.pm/*
+*://zak3939.booth.pm/*
+*://takanasirui.booth.pm/*
 
 # ----
 # - Request Add
