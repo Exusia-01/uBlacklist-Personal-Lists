@@ -181,6 +181,10 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://enh-studio.booth.pm/*
 *://zak3939.booth.pm/*
 *://takanasirui.booth.pm/*
+*://pumpkinyoi.booth.pm/*
+*://alliswell-studio.booth.pm/*
+*://chonoodle.booth.pm/*
+
 
 # ----
 # - Request Add
