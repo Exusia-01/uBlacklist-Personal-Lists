@@ -184,6 +184,12 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://pumpkinyoi.booth.pm/*
 *://alliswell-studio.booth.pm/*
 *://chonoodle.booth.pm/*
+*://mikartin.booth.pm/*
+*://alice-cream.booth.pm/*
+*://al-icecream.booth.pm/*
+*://goodplace.booth.pm/*
+*://kinokokoumuten.booth.pm/*
+*://tsukushia.booth.pm/*
 
 
 # ----
