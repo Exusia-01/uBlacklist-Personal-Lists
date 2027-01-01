@@ -201,6 +201,7 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://yuku7749.booth.pm/*
 *://pandarake.booth.pm/*
 *://whitestudio2026.booth.pm/*
+*://shun-tools.booth.pm/*
 
 # ----
 # - Request Add
