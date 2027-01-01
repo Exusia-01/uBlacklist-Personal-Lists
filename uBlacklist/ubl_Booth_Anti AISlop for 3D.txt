@@ -190,7 +190,17 @@ description: くたばれAISlop。3Dカテゴリ用、完全に個人用なの�
 *://goodplace.booth.pm/*
 *://kinokokoumuten.booth.pm/*
 *://tsukushia.booth.pm/*
-
+*://tekuteku-pet.booth.pm/*
+*://3dmm.booth.pm/*
+*://sheet-dougubako.booth.pm/*
+*://studioyebisu.booth.pm/*
+*://zerotypefantasy.booth.pm/*
+*://zungetchu.booth.pm/*
+*://sou-craft3d.booth.pm/*
+*://3d-sozai-lab.booth.pm/*
+*://yuku7749.booth.pm/*
+*://pandarake.booth.pm/*
+*://whitestudio2026.booth.pm/*
 
 # ----
 # - Request Add
